@@ -1,0 +1,4 @@
+making/frames/
+__pycache__/
+.vercel
+.DS_Store
