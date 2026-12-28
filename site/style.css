@@ -169,10 +169,10 @@ footer{min-height:82vh;padding:0 clamp(20px,6vw,90px) 7vh;display:flex;flex-dire
 
 /* one page of paper */
 @media print{
-  @page{size:A4;margin:9mm 13mm}
+  @page{size:A4;margin:8mm 13mm}
   :root,[data-lights]{--wall:#fff;--pool:#fff;--ink:#000;--soft:#333;--red:#8c1a08;color-scheme:light}
   html,body,.room,.year,footer{background:#fff!important}
-  body{font-size:8.3pt;line-height:1.3}
+  body{font-size:7.9pt;line-height:1.3}
   .bar,.thing,.table,.hint,.rail,.skip,.space,.write,#copy,#copied,.no,.year .made{display:none!important}
   .walk .path,.walk .room{height:auto!important;position:static;contain:none;overflow:visible}
   .room{display:block;columns:2;column-gap:8mm;background:none}
@@ -182,10 +182,10 @@ footer{min-height:82vh;padding:0 clamp(20px,6vw,90px) 7vh;display:flex;flex-dire
   h1,.walk h1,.walk .hero h1{font-size:22pt}
   .walk .hero .lead,.lead,.walk .hero .who,.who{font-size:9.5pt;margin:2pt 0 0;max-width:none}
   .who{margin-bottom:6pt!important}
-  .walk .obj .label,.label{position:static;transform:none!important;overflow:visible;-webkit-mask:none!important;mask:none!important;max-width:none;font-size:8.3pt}
+  .walk .obj .label,.label{position:static;transform:none!important;overflow:visible;-webkit-mask:none!important;mask:none!important;max-width:none;font-size:7.9pt}
   .walk .obj .text,.text{padding:4pt 0 0!important;transform:none!important}
   .label h2,.more h2{font-size:14pt;margin:0}
-  .label p+p,.label .made{margin:1.5pt 0 0!important;font-size:8.3pt}
+  .label p+p,.label .made{margin:1.5pt 0 0!important;font-size:7.9pt}
   .go a::after{content:" " attr(href)}
   .go a{display:block;padding:0;font-weight:400;text-decoration:none;font-size:7.6pt}.go{display:block}
   .year{display:block;padding:3pt 0 0}
